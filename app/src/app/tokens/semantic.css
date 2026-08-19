@@ -1,0 +1,14 @@
+:root {
+  --semantic-surface-primary: var(--primitive-neutral-0);
+  --semantic-surface-secondary: var(--primitive-neutral-50);
+  --semantic-surface-elevated: var(--primitive-neutral-0);
+  --semantic-surface-accent: var(--primitive-brand-50);
+
+  --semantic-content-primary: var(--primitive-neutral-900);
+  --semantic-content-secondary: var(--primitive-neutral-700);
+  --semantic-content-muted: var(--primitive-neutral-500);
+  --semantic-content-inverse: var(--primitive-neutral-0);
+
+  --semantic-border-subtle: var(--primitive-neutral-200);
+  --semantic-border-strong: var(--primitive-neutral-300);
+}
