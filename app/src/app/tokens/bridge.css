@@ -1,0 +1,50 @@
+.text-display-xl {
+  font-size: var(--typography-display-xl);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.text-display-lg {
+  font-size: var(--typography-display-lg);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.text-display-md {
+  font-size: var(--typography-display-md);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.text-heading-lg {
+  font-size: var(--typography-heading-lg);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.text-heading-md {
+  font-size: var(--typography-heading-md);
+  line-height: 1.25;
+}
+
+.text-body-lg {
+  font-size: var(--typography-body-lg);
+  line-height: 1.6;
+}
+
+.text-body-md {
+  font-size: var(--typography-body-md);
+  line-height: 1.6;
+}
+
+.text-body-sm {
+  font-size: var(--typography-body-sm);
+  line-height: 1.5;
+}
+
+.text-label-sm {
+  font-size: var(--typography-label-sm);
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

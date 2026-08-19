@@ -1,0 +1,36 @@
+@theme {
+  --font-satoshi: var(--font-satoshi-variable);
+
+  --color-brand-50: var(--primitive-brand-50);
+  --color-brand-100: var(--primitive-brand-100);
+  --color-brand-200: var(--primitive-brand-200);
+  --color-brand-300: var(--primitive-brand-300);
+  --color-brand-400: var(--primitive-brand-400);
+  --color-brand-500: var(--primitive-brand-500);
+  --color-brand-600: var(--primitive-brand-600);
+  --color-brand-700: var(--primitive-brand-700);
+  --color-brand-800: var(--primitive-brand-800);
+  --color-brand-900: var(--primitive-brand-900);
+
+  --color-surface-primary: var(--semantic-surface-primary);
+  --color-surface-secondary: var(--semantic-surface-secondary);
+  --color-surface-elevated: var(--semantic-surface-elevated);
+  --color-surface-accent: var(--semantic-surface-accent);
+
+  --color-content-primary: var(--semantic-content-primary);
+  --color-content-secondary: var(--semantic-content-secondary);
+  --color-content-muted: var(--semantic-content-muted);
+  --color-content-inverse: var(--semantic-content-inverse);
+
+  --color-border-subtle: var(--semantic-border-subtle);
+  --color-border-strong: var(--semantic-border-strong);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 8px 32px rgb(15 23 42 / 0.08);
+  --shadow-card: 0 12px 40px rgb(15 23 42 / 0.12);
+}
