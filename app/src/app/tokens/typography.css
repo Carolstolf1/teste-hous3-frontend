@@ -1,0 +1,11 @@
+:root {
+  --typography-display-xl: clamp(2.75rem, 5vw, 4.5rem);
+  --typography-display-lg: clamp(2.25rem, 4vw, 3.5rem);
+  --typography-display-md: clamp(1.875rem, 3vw, 2.75rem);
+  --typography-heading-lg: clamp(1.5rem, 2.5vw, 2rem);
+  --typography-heading-md: clamp(1.25rem, 2vw, 1.5rem);
+  --typography-body-lg: 1.125rem;
+  --typography-body-md: 1rem;
+  --typography-body-sm: 0.875rem;
+  --typography-label-sm: 0.75rem;
+}
